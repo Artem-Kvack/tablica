@@ -1,0 +1,52 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <script>
+     
+let tablica = [];
+
+for (let i = 0; i < 10; i++) {
+  tablica.push(Math.floor(Math.random() * 100));
+}
+
+console.log( tablica);
+
+
+console.log( tablica[7]);
+
+
+tablica.sort((a, b) => b - a);
+console.log( tablica);
+
+
+tablica.pop();
+console.log( tablica);
+
+
+let losowa = Math.floor(Math.random() * 100);
+
+if (losowa > 69) {
+  tablica.unshift("secretInput");
+} else {
+  tablica.unshift(losowa);
+}
+
+console.log( tablica);
+
+
+let last = tablica.length - 1;
+
+let temp = tablica[last];
+tablica[last] = tablica[last - 1];
+tablica[last - 1] = temp;
+
+console.log( tablica);
+
+        </script>
+ </body>
+ </html>                
